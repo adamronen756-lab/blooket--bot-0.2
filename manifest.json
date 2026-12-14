@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "QuizPlay Control",
+  "version": "1.0.0",
+  "description": "A multi-game quiz practice companion with a private demo control panel.",
+  "action": {
+    "default_title": "QuizPlay Control",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"]
+}

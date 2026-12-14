@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuizPlay Control</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="mark">Q</div>
+    <div><h1>QuizPlay</h1><p>Play • Practise • Learn</p></div>
+    <span class="pill">DEMO</span>
+  </header>
+
+  <section id="joinPanel" class="panel">
+    <h2>Join a practice session</h2>
+    <label for="game">Choose a game</label>
+    <select id="game">
+      <option>Blooket-style practice</option>
+      <option>Gimkit-style practice</option>
+      <option>Wayground-style practice</option>
+      <option>My own quiz</option>
+    </select>
+    <label for="pin">Session PIN</label>
+    <input id="pin" inputmode="numeric" placeholder="Enter demo PIN">
+    <label for="nickname">Player nickname</label>
+    <input id="nickname" maxlength="20" placeholder="Your nickname">
+    <button id="join" class="primary">Open practice panel</button>
+    <p class="hint">This PIN opens a local demo session only. It does not connect to or change a live classroom game.</p>
+  </section>
+
+  <section id="controlPanel" class="panel hidden">
+    <div class="sessionline"><div><h2 id="sessionTitle">Practice session</h2><p id="sessionMeta"></p></div><button id="leave" class="small secondary">Leave</button></div>
+    <div class="balance">
+      <div><span class="muted">DEMO COINS</span><strong id="coins">100</strong></div>
+      <span class="coin">✦</span>
+    </div>
+    <div class="grid">
+      <button id="addCoins" class="tile"><b>＋</b><span>Add demo coins</span></button>
+      <button id="leaderboard" class="tile"><b>🏆</b><span>Practice leaderboard</span></button>
+      <button id="freeze" class="tile"><b>Ⅱ</b><span id="freezeLabel">Pause demo</span></button>
+      <button id="helper" class="tile"><b>✦</b><span>Question helper</span></button>
+    </div>
+    <div id="notice" class="notice">Your private practice panel is ready.</div>
+    <div id="helperBox" class="helper hidden">
+      <label for="question">Paste a practice question</label>
+      <textarea id="question" rows="3" placeholder="Type a question you want to understand..."></textarea>
+      <button id="explain" class="primary">Get study guidance</button>
+      <p id="helperResult" class="hint">Use this for learning and practice, not live tests.</p>
+    </div>
+    <p class="hint">All controls affect this extension's demo only. They do not alter Blooket, Gimkit, Wayground, scores, currency, or other players.</p>
+  </section>
+  <footer>QuizPlay Control · Independent practice companion</footer>
+  <script src="popup.js"></script>
+</body>
+</html>
